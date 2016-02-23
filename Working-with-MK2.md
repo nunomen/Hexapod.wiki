@@ -5,3 +5,4 @@
 3. Navigate to the directory of the project.
 4. Before working on it, ensure that is the latest version by running the following git commands.
 
+[Getting started with VIM](https://scotch.io/tutorials/getting-started-with-vim-an-interactive-guide)
