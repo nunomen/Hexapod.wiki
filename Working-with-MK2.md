@@ -1,10 +1,11 @@
-# Quickstart instructions
+## Quickstart instructions
 1. Install [Putty](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)
 2. Establish a SSH session on Putty between your computer and the Raspberry Pi.
  * For this effect, use the IP address from the Pi and its SSH communication port.
 3. Navigate to the directory of the project.
 4. Before working on it, ensure that you are in the latest version of the master branch by running the following git commands.
 
+## Useful Knowledge
 
 [Getting started with VIM](https://scotch.io/tutorials/getting-started-with-vim-an-interactive-guide)
 
