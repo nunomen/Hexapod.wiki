@@ -23,3 +23,5 @@ We're considering that you have your own printer or you can borrow one from your
 - Raspberry Pi 2: 39 €
 - 16 GB Class 10 Micro SD card: 7 €
 - Powerbank: 5 €
+
+## Total: 223 €
