@@ -1,7 +1,3 @@
-# Hexapod
-
-## Useful Links
-
 <table>
     <tr>
         <td> 
