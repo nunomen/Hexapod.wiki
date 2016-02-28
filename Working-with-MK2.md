@@ -1,5 +1,5 @@
 ## Quickstart instructions
-1. Install [Putty](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)
+1. Download [Putty](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)
 2. Establish a SSH session on Putty between your computer and the Raspberry Pi.
  * For this effect, use the IP address from the Pi and its SSH communication port.
 3. Navigate to the directory of the project.
