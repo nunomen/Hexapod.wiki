@@ -1,1 +1,1 @@
-Put here the shield layout.
+[[https://github.com/littlebrat/Hexapod/blob/master/imgs/pinout%20shield.png]]
