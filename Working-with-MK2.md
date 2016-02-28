@@ -7,6 +7,7 @@
 
 ## Safety Measures
 * Always turn on the battery switch to power the electronics before connecting to the Raspberry Pi.
+* To turn off the robot, disconnect the Raspberry Pi, then power off the switch button.
 
 ## Useful Knowledge
 
