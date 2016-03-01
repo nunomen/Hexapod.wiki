@@ -1,1 +1,0 @@
-* [Servo Driver](http://openservo.com/)
