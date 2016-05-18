@@ -1,1 +1,1 @@
-Placeholder.
+[Features currently under implementation phase. Information will be added after successfully completing the test phase]
