@@ -1,4 +1,4 @@
-# Updating Firmware
+# Instructions
 
 There are some steps needed before updating the code on the arduino.
 
