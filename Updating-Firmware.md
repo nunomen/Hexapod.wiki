@@ -8,6 +8,8 @@ Install this library to compile the arduino code while mantaining a session on t
 
 Follow the instruction set on the website: 
 
-[Arduino Makefile](https://github.com/sudar/Arduino-Makefile)
+
+- [Arduino Cmake](https://github.com/queezythegreat/arduino-cmake) **Preferred**
+- [Arduino Makefile](https://github.com/sudar/Arduino-Makefile)
 
 TODO: write makefile.
